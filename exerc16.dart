@@ -9,9 +9,9 @@ print('Digite seu aumento: ');
 double? taxa_aumento = double.parse(stdin.readLineSync()?? "0");
 
 
-double aumento = salario * taxa_aumento;
-
-print('Seu salário atual é de: $aumento');
+double aumento = salario * taxa_aumento / 100;
+salario = salario + aumento;
+print('Seu salário atual é de: R\$ $salario pois você teve um aumento de  R\$ ${aumento}');
 
 
 
